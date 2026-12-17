@@ -10,11 +10,11 @@
 
 <br/>
 
-<a href="https://github.com/cold-petals/mh-update/releases/latest">
+<a href="https://github.com/c0ld-petals/mh-update/releases/latest">
 <img src="https://img.shields.io/badge/LATEST%20RELEASE-29283D?style=for-the-badge&logo=github&logoColor=EAE5F2" />
 </a>
 
-<a href="https://github.com/cold-petals/mh-update/releases">
+<a href="https://github.com/c0ld-petals/mh-update/releases">
 <img src="https://img.shields.io/badge/ALL%20RELEASES-29283D?style=for-the-badge&logo=github&logoColor=EAE5F2" />
 </a>
 
@@ -45,7 +45,7 @@ Everything related to official MH Client releases lives here.
 
 Download the newest available build from the official GitHub Releases page.
 
-<a href="https://github.com/cold-petals/mh-update/releases/latest">
+<a href="https://github.com/c0ld-petals/mh-update/releases/latest">
 <img src="https://img.shields.io/badge/DOWNLOAD%20LATEST%20VERSION-514B68?style=for-the-badge&logo=github&logoColor=ffffff" />
 </a>
 
@@ -70,7 +70,7 @@ Download the newest available build from the official GitHub Releases page.
 
 ## 04 — Installation
 
-1. Open the [latest releases page](https://github.com/cold-petals/mh-update/releases/latest).
+1. Open the [latest releases page](https://github.com/c0ld-petals/mh-update/releases/latest).
 2. Download the appropriate release asset.
 3. Follow the installation instructions provided with that release.
 4. Launch MH Client.
